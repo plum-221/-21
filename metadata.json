@@ -1,0 +1,6 @@
+{
+  "name": "无限画布",
+  "description": "支持自由缩放与拖拽的单屏幕无限画布便签与节点应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
